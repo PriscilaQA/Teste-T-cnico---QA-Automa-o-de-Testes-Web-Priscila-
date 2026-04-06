@@ -37,14 +37,14 @@ https://magento2-demo.magebit.com
 
 **Estrutura do Projeto:**
 
-cypress/
- ┣ e2e/
- ┃ ┗ fluxo-ecommerce.cy.js
- ┣ support/
- ┃ ┗ commands.js (comando customizado de login)
-cypress.config.js
-package.json
-README.md
+ cypress/
+ e2e/
+ fluxo-ecommerce.cy.js
+ support/
+ commands.js (comando customizado de login)
+ cypress.config.js
+ package.json
+ README.md
 
 **Pré-requisitos:**
 
